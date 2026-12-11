@@ -1,9 +1,9 @@
 {
-  "schema_version": 1,
-  "sequence": 1,
-  "issued_unix": 1796850021,
-  "expires_unix": 1828386021,
-  "published": "2026-12-09",
+  "schema_version": 2,
+  "sequence": 2,
+  "issued_unix": 1797026896,
+  "expires_unix": 1828562896,
+  "published": "2026-12-10",
   "btc_addresses": [
     "123WBUDmSJv4GctdVEz6Qq6z8nXSKrJ4KX",
     "125W5ek3DT6Zqy5S2iPt4FHQdNMCbZA3FU",
@@ -537,5 +537,12 @@
     "bc1qz654h5qcqzalv6ltpxsk4ksdcc3e20wkedqntgnarv3a0t2e2p7scr48pl",
     "bc1qzcg8y0utezp7zkp2cmqppd3x80l4gpqzew25wy",
     "bc1qzqqdvukupr0qr5uckn2zjn40mkflnxu8fuuqdp"
-  ]
+  ],
+  "sol_addresses": [
+    "42RLPACwZPx3vYYmxSueqsogfynBDqXK298EDsNoyoHi",
+    "6wjqWWra8ombzaw6VHrG5xpQ972jCYF6bbHiFCbWmr4U",
+    "Fc1EwQUZyTEagaDvA1utHXCcZNyG1x2PLt2DfNu1cJdH",
+    "FuCC7GoYwt5TsNTjWL23Xx9UKCvC18chjMEFPL3vJDCC"
+  ],
+  "qtc_addresses": []
 }
